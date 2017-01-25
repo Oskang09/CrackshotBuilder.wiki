@@ -1,5 +1,3 @@
-### How To Use
-
 # Sound Editing 
 ![](https://www.spigotmc.org/attachments/upload_2017-1-21_14-51-17-png.205779/)
 
