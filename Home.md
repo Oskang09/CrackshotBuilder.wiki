@@ -12,6 +12,7 @@ Discord = Oskang09#4170 (Maybe i will open a discord server for everyone discuss
 * Sound Test/Play (Testing Sound) [ Needed [Soundpack](https://github.com/Oskang09/CrackshotBuilder/releases/download/dev4.1/soundpack.rar) ]
 * [Updater](https://github.com/Oskang09/CrackshotBuilder/wiki/Updater)
 * [Development Progress](https://github.com/Oskang09/CrackshotBuilder/wiki/Development)
+* [Others](https://github.com/Oskang09/CrackshotBuilder/wiki/Others)
 * Looking for donate? Paypal - ngszechen@hotmail.com
 
 ![](https://www.spigotmc.org/attachments/upload_2017-1-21_14-50-51-png.205778/)
