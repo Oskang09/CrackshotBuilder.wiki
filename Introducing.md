@@ -1,6 +1,7 @@
 ![](https://www.spigotmc.org/attachments/crackshot-builder-png.205784/)
 # Crackshot Builder Wiki
 is made by Language C# and IDE Visual Studio , Author —— iRegalia , I'm a student and i do what i learnt and keep replaying for remember the Codes so Done this Builder will get into Another so always welcome to see about mine works.
+
 Discord = Oskang09#4170 (Maybe i will open a discord server for everyone discussing about features and bugs also discussing for gun design)
 
 * [https://github.com/Oskang09/CrackshotBuilder/wiki/Tutorial-Using-Crackshot-Builder](Tutorial Using Crackshot Builder)
