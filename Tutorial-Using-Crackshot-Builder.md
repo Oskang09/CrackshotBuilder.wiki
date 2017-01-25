@@ -36,5 +36,3 @@ There have 2 button at YAML Generate UI , BUILD button is for generating yaml fi
 ![](https://goo.gl/r2rqI4)
 
 Updater is update the file without any installer, when u check for update and see a new version and updatable , u just click the update will display this UI also please dun **OPEN YOUR Crackshot Builder when UPDATE **if not it will throw Error and didn't update well. You can see the Update Content at the Dialog below Update. It will display after donwloaded Update File.
-
-#TTPHelper
