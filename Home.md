@@ -7,6 +7,8 @@ Discord = Oskang09#4170 (Maybe i will open a discord server for everyone discuss
 * [https://github.com/Oskang09/CrackshotBuilder/wiki/Tutorial-Using-Crackshot-Builder](Tutorial Using Crackshot Builder)
 * Enchantment List ( MC 1.11.0 )
 * Item IDS List ( MC 1.11.0 )
+* Potion IDS List ( MC 1.11.0 )
+* Entity List ( MC 1.9 )
 * Sound List (MC 1.9 or Upper) [ Lower 1.9 version Sound will be added later ]
 * Sound Test/Play (Testing Sound) [ Needed [Soundpack](https://github.com/Oskang09/CrackshotBuilder/releases/download/dev4.1/soundpack.rar) ]
 * Updater 
