@@ -4,7 +4,7 @@ is made by Language C# and IDE Visual Studio , Author —— iRegalia , I'm a st
 
 Discord = Oskang09#4170 (Maybe i will open a discord server for everyone discussing about features and bugs also discussing for gun design)
 
-* [https://github.com/Oskang09/CrackshotBuilder/wiki/Tutorial-Using-Crackshot-Builder](Tutorial Using Crackshot Builder)
+* [Tutorial Using Crackshot Builder](https://github.com/Oskang09/CrackshotBuilder/wiki/Tutorial-Using-Crackshot-Builder)
 * Enchantment List ( MC 1.11.0 )
 * Item IDS List ( MC 1.11.0 )
 * Potion IDS List ( MC 1.11.0 )
