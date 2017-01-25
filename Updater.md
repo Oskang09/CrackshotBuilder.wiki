@@ -1,0 +1,2 @@
+Updater is using replace file method and detecting file if need to delete , so it just update file and didn't update software verison ( version i using with Variables ). Updater has used version of github release file link and pastebin.com for checking version for download new version.
+![](https://goo.gl/gA6kWV)
