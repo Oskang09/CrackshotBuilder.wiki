@@ -6,7 +6,7 @@
 You click the Add Sound Button u will see a window like the picture above, you can choose the sound you want and try it with Test Sound Button (IF you have Soundpack), also click AddSound Button u will see the Sound you choose have added in listbox. If you looking for remove it just choose the sound in listbox and click Remove Sound.
 
 # Enchantment Editing
-![](https://goo.gl/lgnr6b)
+![](https://goo.gl/M1cdkV)
 
 Click the ComboBox you will seen the enchantment listed for you and choose that you want , also beside the enchantment box is the level of the enchantment. If you looking for remove it just remove the text and done.
 
