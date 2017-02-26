@@ -31,8 +31,3 @@ If you Enabled a features it will added to YAML when u generate so if you didn't
 ![](https://goo.gl/g47zNM)
 
 There have 2 button at YAML Generate UI , BUILD button is for generating yaml files that stuff you have set, and SAVE is for saving yaml to a file , it will display a save dialog so u can save it at where you want.
-
-# Updater
-![](https://goo.gl/r2rqI4)
-
-Updater is update the file without any installer, when u check for update and see a new version and updatable , u just click the update will display this UI also please dun **OPEN YOUR Crackshot Builder when UPDATE **if not it will throw Error and didn't update well. You can see the Update Content at the Dialog below Update. It will display after donwloaded Update File.
