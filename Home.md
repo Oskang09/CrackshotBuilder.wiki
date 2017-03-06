@@ -13,7 +13,7 @@ Discord = Oskang09#4170 (Maybe i will open a discord server for everyone discuss
 * [Load Guns](https://github.com/Oskang09/CrackshotBuilder/wiki/Load-Guns)
 * [Development Progress](https://github.com/Oskang09/CrackshotBuilder/wiki/Development)
 * [Others](https://github.com/Oskang09/CrackshotBuilder/wiki/Others)
-* Looking for donate? Paypal - ngszechen@hotmail.com
+* Looking for donate? Paypal - ngszechen@hotmail.com or [Paypal.ME](https://www.paypal.me/iRegalia)
 
 ![](https://www.spigotmc.org/attachments/upload_2017-1-21_14-50-51-png.205778/)
 ![](https://www.spigotmc.org/attachments/upload_2017-1-21_14-50-51-png.205778/)
